@@ -121,7 +121,7 @@ export function PackPicker({ room, onPick }: { room: Room; onPick: (packId: stri
       <span className="pack-field-label">{t('join.settingPack')}</span>
       <button type="button" className="pack-btn" onClick={openSheet} aria-haspopup="dialog" aria-label={`${t('pack.choose')}: ${packLabel(room.pack_id)}`} data-testid="pack-btn">
         <span data-testid="pack-current">{packLabel(room.pack_id)}</span>
-        <span className="pack-caret" aria-hidden="true">▾</span>
+        <svg className="pack-caret" aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/></svg>
       </button>
       {!open && msgEl}
       {open && (

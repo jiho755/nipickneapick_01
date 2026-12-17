@@ -484,3 +484,7 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.01em; }
 /* 구매 확인: 청약철회 제한 안내 */
 .pack-refund-note { margin: 8px 0 0; font-size: 12px; line-height: 1.5; color: var(--muted, #B9B3D9); }
 .pack-refund-note a { color: inherit; text-decoration: underline; }
+
+/* 대기실 설정: 팩 버튼과 select 의 화살표를 같은 꺾쇠(⌄) 모양으로 통일 */
+.settings select { -webkit-appearance: none; appearance: none; padding-right: 34px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; background-size: 14px 14px; }
+.pack-btn .pack-caret { color: var(--ink); opacity: 1; flex: none; }
