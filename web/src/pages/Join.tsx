@@ -266,7 +266,8 @@ export default function Join() {
             </div>
             {copied && <p className="ok" role="status" data-testid="copied-msg">{t('join.copied')}</p>}
             {inviteMsg && !copied && <p className="error" role="alert">{inviteMsg}</p>}
-            <p className="muted small join-url" data-testid="join-url">{url}</p>
+            {/* 주소 줄은 화면에 보이지 않게 숨김 (테스트용으로 DOM 에는 남김) */}
+            <p className="join-url join-url--hidden" aria-hidden="true" data-testid="join-url">{url}</p>
           </section>
         ) : <WaitCards />}
         {playedBefore && !isHost ? (
